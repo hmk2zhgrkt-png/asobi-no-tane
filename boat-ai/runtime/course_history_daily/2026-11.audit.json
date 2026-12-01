@@ -1,13 +1,13 @@
 {
   "month": "2026-11",
-  "asof": "2026-11-29",
+  "asof": "2026-11-30",
   "file": "2026-11.csv.gz",
-  "sha256": "c6356ff7cd241798322f04b72305cb736a85e3bf00a6724603bf6c506da1b492",
-  "days_requested": 29,
-  "days_downloaded": 29,
+  "sha256": "62a6c740932e4f32761b32f5c95a915464b1266f623f3b11fabb7d04df16d0c0",
+  "days_requested": 30,
+  "days_downloaded": 30,
   "days_missing": 0,
-  "racer_rows": 23658,
-  "clean_six_boat_races": 3943,
+  "racer_rows": 24444,
+  "clean_six_boat_races": 4074,
   "days": [
     {
       "date": "2026-11-01",
@@ -206,6 +206,13 @@
       "complete_races": 170,
       "invalid_or_disqualified_race": 19,
       "non_six_boat_race": 3
+    },
+    {
+      "date": "2026-11-30",
+      "status": "ok",
+      "complete_races": 131,
+      "invalid_or_disqualified_race": 12,
+      "non_six_boat_race": 1
     }
   ],
   "source": "official BOATRACE completed K-LZH",
