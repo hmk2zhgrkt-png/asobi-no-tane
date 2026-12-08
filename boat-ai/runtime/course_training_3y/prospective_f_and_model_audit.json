@@ -46,12 +46,12 @@
   "prospective_research_race_count": 2,
   "prospective_base_race_count": 2,
   "source_checks": {
-    "archived_base_events": 28,
+    "archived_base_events": 29,
     "archived_research_events": 5,
     "completed_research_events": 5,
     "retrospective_research_excluded": 3,
-    "base_events_scored_after_cutoff": 26,
-    "events_with_result": 28,
+    "base_events_scored_after_cutoff": 27,
+    "events_with_result": 29,
     "meeting_day_missing": 2,
     "multiple_versions_of_same_race_deduplicated": 0
   },
