@@ -1,13 +1,13 @@
 {
   "month": "2026-12",
-  "asof": "2026-12-18",
+  "asof": "2026-12-19",
   "file": "2026-12.csv.gz",
-  "sha256": "59cc2b9c9922837e879ce0593b161c4a24d3c58ce830d8b5679160d0e7cce565",
-  "days_requested": 18,
-  "days_downloaded": 18,
+  "sha256": "bca9ce22b520f31cda6d9f4fcf6b8e96c6116439beea914ffa1e50dfe7985112",
+  "days_requested": 19,
+  "days_downloaded": 19,
   "days_missing": 0,
-  "racer_rows": 14940,
-  "clean_six_boat_races": 2490,
+  "racer_rows": 15732,
+  "clean_six_boat_races": 2622,
   "days": [
     {
       "date": "2026-12-01",
@@ -130,6 +130,13 @@
       "status": "ok",
       "complete_races": 145,
       "invalid_or_disqualified_race": 10,
+      "non_six_boat_race": 1
+    },
+    {
+      "date": "2026-12-19",
+      "status": "ok",
+      "complete_races": 132,
+      "invalid_or_disqualified_race": 11,
       "non_six_boat_race": 1
     }
   ],
